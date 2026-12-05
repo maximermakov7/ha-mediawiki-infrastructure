@@ -23,9 +23,9 @@ Ubuntu 22.04 Nginx KeepAlived PostgreSQL 14 MediaWiki Zabbix NFS Bash Cron
 
 **📂 Структура репозитория**
 
-/configs — конфигурационные файлы (Nginx, KeepAlived, Postgres).
+/configs — конфигурационные файлы (Nginx, KeepAlived).
 
-/scripts — скрипты резервного копирования и восстановления.
+/scripts — скрипты резервного копирования.
 
 /docs — полная техническая документация и архитектурная схема.
 
